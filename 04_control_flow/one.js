@@ -2,9 +2,9 @@
 
 // const userLoggedIn = true
 
-//if(condition){
+// if(condition){
 // in if if condition is true so the code inside it is executed and if false it don't executes it
-//}
+// }
 
 
 if( 2 !== "2"){      

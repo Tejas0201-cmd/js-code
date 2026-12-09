@@ -6,7 +6,7 @@ if(userEmail){
     console.log("Not Got");
 }
 
-// to yha pe jo hai userEmail ko sirf hum if me likh rhe aur use true man liya gya hai kyuki userEmail me ek string stored hai aur use hi true man liya gya 
+// to yha pe jo hai userEmail ko sirf hum if me likh rhe aur use true man liya gya hai kyuki userEmail me ek string stored hai aur use hi true man liya gaya 
 
 // aur agar userEmail = "" (empty string) hai to maan liya gya ki ye false hai automatically
 
