@@ -16,7 +16,7 @@ if(userEmail){
 // false , 0 , - 0 , BigInt 0n , "" , null , undefined , NaN 
 
 
-// truthy values -
+//  truthy values -
 
 // "0" , "false" , " " (space in string) , [] (Empty Array) , {} (Empty Object) , function(){}  => (Empty Function)
 
