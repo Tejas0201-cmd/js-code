@@ -9,7 +9,7 @@ function MyName(){
 // MyName()           // always use () when yu call a function
 
 
-// In js we dont need to write datatype of the given parameters ( parameters => the values given in the function in ()  )
+// In js we dont need to write datatype of the given parameters ( parameters => the values given in the function in ()   )
 
 
 // while calling addTwoNumbers(3, 4) or any function the values which we pass in () are known as arguments
