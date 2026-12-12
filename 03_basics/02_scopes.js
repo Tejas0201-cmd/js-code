@@ -4,7 +4,7 @@ if(true){                     // ye ek block scope hai
     console.log("INNER : ",a);
 }
 
-// iske andr dclare ya initialize ki gyi value ko hum bahar nhi access kr skte hai uss block ke jaise yha if ke bahar nhi yhi uska scope hai
+// iske andr dclare ya initialize ki gyi value ko hum bahar nhi access kr skte hai uss block ke jaise yha if ke bahar nhi yhi uska scope hai 
 
 
 // iske bahar ye global scope hai
