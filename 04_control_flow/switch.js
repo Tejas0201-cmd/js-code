@@ -1,4 +1,4 @@
-// switch case statement
+//  switch case statement
 
 /*
 switch (key) {
