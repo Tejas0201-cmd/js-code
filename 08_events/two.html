@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur code</h1>
+    <button id="stop">Stop</button>
+</body>
+<script>
+
+
+    // setTimeout -> set a time after which a thing occurs on the page
+
+    // clearTimeout -> stops the page to not do what is set to do in setTimeout
+
+    const sayTejas = function(){
+        console.log("Tejas");
+    }
+
+    const HeadingChange = function(){
+        document.querySelector('h1').innerHTML = "Best JS Series"
+    }
+
+    const removeTimeout = setTimeout(HeadingChange, 2000)
+
+    document.querySelector('#stop').addEventListener('click' ,function(){
+        clearTimeout(removeTimeout)
+        console.log("STOPPED")
+    })
+</script>
+</html>
