@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: grey;">
+        0   UNSENT  Client has been created. open() not called yet.
+1   OPENED  open() has been called.
+2   HEADERS_RECEIVED    send() has been called, and headers and status are available.
+3   LOADING Downloading; responseText holds partial data.
+4   DONE    The operation is complete.
+</body>
+<script>
+    // in this states continuously gets changed 
+    
+    // xhr.open()  ->  we open the url and give two parameters first what to do , second the url of the page
+
+    // x.send()  -> we send request of data 
+
+    // xhr.readyState  -> we get the ready state executed till
+
+    // xhr.onreadystatechange  ->  monitors the things continuosly and takes only a function to do that
+    // ( jb function lena rehta hai to hum kya krte hai vo hume kya krna hai usse function ke andr execute krana rehta hai isme ) 
+
+    // response of url  ->  comes in string
+
+    // JSON.parse  ->  JSON is also said to be a datatype , and parse converts the current datatype into JSON (object)
+
+    const requestUrl = 'https://api.github.com/users/hiteshchoudhary';
+    const xhr = new XMLHttpRequest();
+    xhr.open('GET' , requestUrl);
+
+    // when state changes everytime function executes
+    xhr.onreadystatechange = function(){
+        console.log(xhr.readyState);
+        if(xhr.readyState === 4){
+            const data = JSON.parse(this.response);
+            console.log(data.followers); 
+
+            // this to know of the current context
+        }
+    }
+    xhr.send();
+</script>
+</html>
