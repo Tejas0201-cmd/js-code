@@ -9,4 +9,23 @@ const randomColor = function(){
     return color
 }
 
-console.log(randomColor)
+let intervalId;
+
+const changeBackgroundColor = function(){
+    document.body.style.backgroundColor = randomColor()
+}
+
+const startChangingColor = function(){
+    if(intervalId == null){
+        intervalId = setInterval(changeBackgroundColor , 1000)
+    }
+}
+
+document.querySelector('#start').addEventListener('click', startChangingColor)
+
+const stopChangingColor = function(){
+    clearInterval(intervalId);
+    intervalId = null
+}
+
+document.querySelector('#stop').addEventListener('click', stopChangingColor)
