@@ -135,3 +135,5 @@ fetch('https://api.github.com/users/tejas0201')
 })
 
 // fetch()   ->  ye ek object hai joki ek url leta hai aur usiki info de deta hai
+
+// NOTE   ->    if error comes from so it will be noted in resolve not in reject , as the data has already came (i.e. error 404) so the response is came but in the response error is generated
