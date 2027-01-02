@@ -5,7 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Closure and Chai</title>
 </head>
-<body>
+<body style="background-color: grey;">
+    <button id="orange">Orange</button>
+    <button id="green">Green</button>
+</body>
     <script>
         // Lexical scoping -> iska matlab hai ki outer function ke andr ek aur function hai to outer function ke variables ka access milta hai andr ke function ko ( andr chahe jitne function ho ) 
 
@@ -27,10 +30,33 @@
             function displayName() {
                 console.log(name);
             }
-            return displayName;
+            return displayName; // yaha pe return me pura inner function ke sath outer function bhi jayega kyuki uska bhi lexical scope (memory share hoti hai)  ja rhahai return krte waqt
         }
         const myFunc = makeFunc();
         myFunc();
     </script>
-</body>
+    <script>
+
+        // onclick -> isko function chahiye hota hai
+
+     //   document.getElementById("orange").onclick = function(){
+      //      document.body.style.backgroundColor = 'orange'
+      //  }
+     //   document.getElementById("green").onclick = function(){
+     //       document.body.style.backgroundColor = 'green'
+     //   }
+
+        
+        // Practical usecase where closure saved the code
+
+
+        function clickHandler(color){
+            return function(){
+                document.body.style.backgroundColor = `${color}`
+            }
+        }
+
+        document.getElementById('orange').onclick = clickHandler("orange")
+        document.getElementById('green').onclick = clickHandler("green")
+    </script>
 </html>
