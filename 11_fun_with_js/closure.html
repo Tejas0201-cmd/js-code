@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closure and Chai</title>
+</head>
+<body>
+    <script>
+        // Lexical scoping -> iska matlab hai ki outer function ke andr ek aur function hai to outer function ke variables ka access milta hai andr ke function ko ( andr chahe jitne function ho ) 
+
+        // parent function ke variable ka access child functions ko hai
+
+        // child function ke variable ka access kisi aur child function ke pass nhi rehta hai
+
+        function init() {
+            let name = "Mozilla"; 
+            function displayName() {
+                console.log(name);
+            }
+            displayName();
+        }
+        init();
+
+        function makeFunc() {
+            const name = "Mozilla";
+            function displayName() {
+                console.log(name);
+            }
+            return displayName;
+        }
+        const myFunc = makeFunc();
+        myFunc();
+    </script>
+</body>
+</html>
